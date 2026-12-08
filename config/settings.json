@@ -4,8 +4,8 @@
     "y1": 113,
     "x2": 1186,
     "y2": 1008,
-    "orientation": "white",
-    "player_color": "white",
+    "orientation": "black",
+    "player_color": "black",
     "monitor_index": 1,
     "inner_margin_ratio": 0.08
   },
