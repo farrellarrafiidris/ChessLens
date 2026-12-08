@@ -1,0 +1,38 @@
+{
+  "board": {
+    "x1": 292,
+    "y1": 113,
+    "x2": 1186,
+    "y2": 1008,
+    "orientation": "white",
+    "player_color": "white",
+    "monitor_index": 1,
+    "inner_margin_ratio": 0.08
+  },
+  "capture": {
+    "poll_interval_ms": 150,
+    "diff_threshold": 6.0,
+    "stability_frames": 2
+  },
+  "vision": {
+    "templates_dir": "assets/templates",
+    "template_size": 64,
+    "match_threshold": 0.62,
+    "use_edge_matching": true,
+    "empty_variance_threshold": 18.0
+  },
+  "engine": {
+    "stockfish_path": "",
+    "movetime_ms": 400,
+    "depth": null,
+    "threads": 2,
+    "hash_mb": 128,
+    "multipv": 1
+  },
+  "ui": {
+    "mode": "hud",
+    "always_on_top": true,
+    "alpha": 0.94,
+    "show_pv": true
+  }
+}
